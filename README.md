@@ -119,6 +119,6 @@ C++ · Embedded Systems · Real-Time Scheduling
 - Email: anandvineeta92@gmail.com
 - Portfolio: https://winnie-224.github.io/
 - GitHub: https://github.com/winnie-224
-- LinkedIn: 
+- LinkedIn: https://www.linkedin.com/in/vineeta-anand
 
 ---
